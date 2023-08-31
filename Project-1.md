@@ -23,8 +23,10 @@ VRRP will eventually be the gateway (10.0.5.1), but in the meantime, set up NAT 
 
 
 
-## vyos02
+# vyos02
+## Basic Network Configuration
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9eaeb2e1-f525-4850-9a8c-2bf737605a76)
 
+## NAT Configuration
 
 
