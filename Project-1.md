@@ -14,9 +14,17 @@ VRRP will eventually be the gateway (10.0.5.1), but in the meantime, set up NAT 
 * Created new user and changed hostnames
 * Configured WAN and LAN IP's for both firewalls and assigned the default gateway [10.0.17.2]
 
-## vyos01
+# vyos01
+## Basic Network Configuration
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/6b240424-00e2-4d0a-901f-0054854f3e9d)
+
+## NAT Configuration
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/a219089e-4c5a-4088-a351-bf02af729474)
+
+
 
 ## vyos02
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9eaeb2e1-f525-4850-9a8c-2bf737605a76)
+
+
 
