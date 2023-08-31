@@ -9,6 +9,8 @@
 
 VRRP will eventually be the gateway (10.0.5.1), but in the meantime, set up NAT on both firewalls to allow the 5 network to pass through the 17 network. Inbound, outbound, masquerade, etc. 
 
+Configured Port forwarding for 80, set it up for 22.
+
 
 ## vyos01 and vyos02
 * Created new user and changed hostnames
