@@ -30,8 +30,8 @@ What happens if the cloud goes down?
 * The 2 routers can "share" the same IPs so that if one fails, no reconfiguration or convergence is required. 
 * VRRP (Virtual Router Redundancy Protocol) will be used to make that happen
 * Port Forwarding will also help meet the redundancy requirements 
-## Just for fun: Set up 2fa for SSH on the web server
-## Covering VRRP
+* Just for fun: Set up 2fa for SSH on the web server
+* Covering VRRP
 
 # Week 1 
 ## **BE VERY CAREFUL ON THE 10.0.17.x NETWORK**
