@@ -1,5 +1,9 @@
 # Project 1 Setup
 
+## Checklist
+✓ Network configured for vyos01 and vyos02
+✗ Network configured for xubuntu wan and lan
+
 ## vyos01 and vyos02
 * Created new user and changed hostnames
 * Configured WAN and LAN IP's for both firewalls and assigned the default gateway [10.0.17.2]
