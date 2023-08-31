@@ -1,7 +1,7 @@
 # Project 1 Setup
 
 ## Checklist
-✓ Network configured for vyos01 and vyos02 ***
+✓ Network configured for vyos01 and vyos02 ###
 ✓ New Users created for vyos01 and vyos02
 
 
