@@ -33,13 +33,14 @@ What happens if the cloud goes down?
 ## Just for fun: Set up 2fa for SSH on the web server
 ## Covering VRRP
 
+# Week 1 
 ## **BE VERY CAREFUL ON THE 10.0.17.x NETWORK**
 This is the WAN, our simulated internet. Play nice.
 
 ## LAN Network
 This will be the 10.0.5.x network. Used for our local devices. 
 
-# Week 1 
+## To Do
 * Get vyos1 and vyos2 configured, get xubuntu wan and lan and web01 routed through vyos and to the internet. 
 * Grab and commit copies of your vyos configurations as you go
 * Build out the structure of your tech journal
