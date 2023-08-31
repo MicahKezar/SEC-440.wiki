@@ -2,9 +2,12 @@
 
 ## Checklist
 ✓ Network configured for vyos01 and vyos02
+
 ✓ New Users created for vyos01 and vyos02
 
+
 ✓ Network configured for xubuntu wan and lan
+
 ✓ New Users created for xubuntu wan and lan
 
 ## vyos01 and vyos02
