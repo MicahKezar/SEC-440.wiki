@@ -28,5 +28,6 @@ VRRP will eventually be the gateway (10.0.5.1), but in the meantime, set up NAT 
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9eaeb2e1-f525-4850-9a8c-2bf737605a76)
 
 ## NAT Configuration
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/1affa6b5-1fec-4084-aadc-82c72f18bc2b)
 
 
