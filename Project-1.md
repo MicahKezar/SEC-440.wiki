@@ -2,15 +2,13 @@
 
 ## Checklist
 ✓ Network configured for vyos01 and vyos02 
-
-***
-
 ✓ New Users created for vyos01 and vyos02
 
-
 ✓ Network configured for xubuntu wan and lan
-
 ✓ New Users created for xubuntu wan and lan
+
+VRRP will eventually be the gateway (10.0.5.1), but in the meantime, set up NAT on both firewalls to allow the 5 network to pass through the 17 network. Inbound, outbound, masquerade, etc. 
+
 
 ## vyos01 and vyos02
 * Created new user and changed hostnames
