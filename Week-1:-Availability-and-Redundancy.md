@@ -33,7 +33,7 @@ What happens if the cloud goes down?
 * Just for fun: Set up 2fa for SSH on the web server
 * Covering VRRP
 
-# Week 1 
+# Week 1 Work
 ## **BE VERY CAREFUL ON THE 10.0.17.x NETWORK**
 This is the WAN, our simulated internet. Play nice.
 
