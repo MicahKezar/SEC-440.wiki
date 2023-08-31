@@ -2,7 +2,9 @@
 
 ## Checklist
 ✓ Network configured for vyos01 and vyos02 
+
 ***
+
 ✓ New Users created for vyos01 and vyos02
 
 
