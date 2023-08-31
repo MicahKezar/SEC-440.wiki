@@ -1,0 +1,8 @@
+# Project 1 Setup
+
+## vyos01 and vyos02
+* Created new user and changed hostnames
+* Configured WAN and LAN IP's for both firewalls and assigned the default gateway [10.0.17.2]
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9eaeb2e1-f525-4850-9a8c-2bf737605a76)
+
