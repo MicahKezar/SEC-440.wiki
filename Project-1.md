@@ -25,7 +25,7 @@ Configured Port forwarding for 80, set it up for 22.
 ## NAT Configuration
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/a219089e-4c5a-4088-a351-bf02af729474)
 
-
+## VRRP Configuration
 
 # vyos02
 ## Basic Network Configuration
@@ -33,5 +33,10 @@ Configured Port forwarding for 80, set it up for 22.
 
 ## NAT Configuration
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/1affa6b5-1fec-4084-aadc-82c72f18bc2b)
+
+
+## Testing
+Test 1: 
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/62323cda-a1d4-4915-a2b1-be2434c42e1f)
 
 
