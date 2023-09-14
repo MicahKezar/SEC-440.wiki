@@ -12,11 +12,6 @@
 ✓ Configured Port forwarding for 80 and 22
 ✓ Configured Multi-Factor Authentication for SSH on web01
 
-
-## vyos01 and vyos02
-* Created new user and changed hostnames
-* Configured WAN and LAN IP's for both firewalls and assigned the default gateway [10.0.17.2]
-
 # vyos01
 ## Basic Network Configuration
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/6b240424-00e2-4d0a-901f-0054854f3e9d)
