@@ -5,13 +5,12 @@
 ✓ New Users created for vyos01 and vyos02
 
 ✓ Network configured for xubuntu wan and lan
-✓ New Users created for xubuntu wan and lan
+✓ New Users created for xubuntu wan and lan 
 
-VRRP will eventually be the gateway (10.0.5.1), but in the meantime, set up NAT on both firewalls to allow the 5 network to pass through the 17 network. Inbound, outbound, masquerade, etc. 
+✓ Set Up VRRP on vyos01 and vyos02 and configured all boxes to use the VRRP IP as the gateway.
 
-✓ Set Up VRRP on vyos01 and vyos02 and configure all boxes to use the VRRP IP as the gateway.
-
-Configured Port forwarding for 80, set it up for 22.
+✓ Configured Port forwarding for 80 and 22
+✓ Configured Multi-Factor Authentication for SSH on web01
 
 
 ## vyos01 and vyos02
