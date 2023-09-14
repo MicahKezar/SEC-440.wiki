@@ -23,7 +23,10 @@ Configured Port forwarding for 80, set it up for 22.
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/6b240424-00e2-4d0a-901f-0054854f3e9d)
 
 ## NAT Configuration
-![image](https://github.com/MicahKezar/SEC-440/assets/71364527/a219089e-4c5a-4088-a351-bf02af729474)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/93bb2405-0197-47e9-ac1f-8bb154ef15fe)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/765212c0-36a5-4bf6-aec3-aaaf8446c094)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/0d0d60a9-c023-437a-ba07-6a37a47e2b53)
+
 
 ## VRRP Configuration
 
