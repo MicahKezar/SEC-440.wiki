@@ -47,3 +47,24 @@ Configured Port forwarding for 80, set it up for 22.
 
 ## Test 3: 
 
+
+
+# Troubleshooting
+
+About halfway through my steps, my webserver stopped wanting to communicate over WAN, and could only be accessed from LAN. My SSH on the other hand would either work, or it wouldn't. It was very random and very spacey. I spent several hours trying to figure out what went wrong, and even had Cole help me. We could figure out anything. Eventually, Cole said, "Check your ARP Tables real quick." I checked, and instantly saw something wrong. 
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/10fe769e-20d6-4a0c-8342-9c951a92f9ee)
+
+Longo's VyOS was showing up in my table. As soon as we figured this out, Longo joined our call by pure coincidence and we spent several hours trying to figure out what was happening. By now, Paul and Jmay joined, and we were all just stumped. Paul had the brilliant idea of having Longo check his VRRP configurations. Turns out he was using Oliver's VRRP ID. Lastly, Paul wanted him to check his network adapters in vSphere.
+
+Lo and behold:
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/99b1e9e3-4fa6-4322-bed2-f201b4eb6a2a)
+
+None of his adapters were configured properly, causing a mass IP conflict with all of us. 
+
+Finally, I was able to get back into my webserver!!!
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9b4b4e4b-ab2c-4055-a438-18eeda2b4fd7)
+
+ 
