@@ -47,7 +47,7 @@ Configured Port forwarding for 80, set it up for 22.
 
 # Testing
 
-### Test 1: From WAN, using arp, determine the real firewall host behind your virtual IP
+## Test 1: From WAN, using arp, determine the real firewall host behind your virtual IP
 
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/62323cda-a1d4-4915-a2b1-be2434c42e1f)
 
