@@ -59,6 +59,12 @@ Configured Port forwarding for 80, set it up for 22.
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/5ac33ca7-1732-471a-9222-a7b0ce3ade27)
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/a62de55c-9e83-40eb-a287-1fd01a4f2fbf)
 
+## Test 4: Xubuntu-lan should still be able to route to the internet
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/c7e7eb77-d95b-439b-8845-617cbf41a44e)
+
+
+## Test 5: Tracepath/traceroute from xubuntu-lan should show the first hop as the redundant firewall.
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/2a3d98b6-2320-4c03-a342-8cc603aa2e31)
 
 
 # Troubleshooting
