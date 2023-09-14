@@ -67,4 +67,9 @@ Finally, I was able to get back into my webserver!!!
 
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9b4b4e4b-ab2c-4055-a438-18eeda2b4fd7)
 
+During the troubleshooting process, I really wanted to find a workaround to block Longo's firewalls from ARP poisoning me. So I built some nifty firewall rules.
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/54d170a1-359d-49df-a8bb-4795759f40c1)
+
+
  
