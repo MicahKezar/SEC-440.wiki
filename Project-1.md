@@ -29,6 +29,8 @@ Configured Port forwarding for 80, set it up for 22.
 
 
 ## VRRP Configuration
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/e2c3b13c-f2fe-4404-8c28-8f02d7f1b80c)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/6c6c3c9a-f691-403b-955c-120461d637d2)
 
 # vyos02
 ## Basic Network Configuration
@@ -39,8 +41,11 @@ Configured Port forwarding for 80, set it up for 22.
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/b0f5a665-95bf-4072-b077-4f5f13feccec)
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9d2af293-1fbb-4737-aceb-141270c86749)
 
+## VRRP Configuration
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/3eb597bd-bb79-41d3-8aba-66fc3728d30f)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/02786f2b-b4b6-4224-a940-8deb6c304904)
 
-## Testing
+# Testing
 
 ### Test 1: From WAN, using arp, determine the real firewall host behind your virtual IP
 
