@@ -55,7 +55,9 @@ Configured Port forwarding for 80, set it up for 22.
 
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/86dcbdc5-b9bf-469e-a0ae-a050a73f30aa)
 
-## Test 3: 
+## Test 3: Kill the active firewall, and test HTTP / SSH
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/5ac33ca7-1732-471a-9222-a7b0ce3ade27)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/a62de55c-9e83-40eb-a287-1fd01a4f2fbf)
 
 
 
