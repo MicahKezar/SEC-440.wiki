@@ -35,7 +35,9 @@ Configured Port forwarding for 80, set it up for 22.
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9eaeb2e1-f525-4850-9a8c-2bf737605a76)
 
 ## NAT Configuration
-![image](https://github.com/MicahKezar/SEC-440/assets/71364527/1affa6b5-1fec-4084-aadc-82c72f18bc2b)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/887d4b07-58e4-487a-9052-e2d47647d71b)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/b0f5a665-95bf-4072-b077-4f5f13feccec)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9d2af293-1fbb-4737-aceb-141270c86749)
 
 
 ## Testing
