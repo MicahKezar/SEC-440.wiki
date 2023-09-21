@@ -53,5 +53,4 @@ MySQL - mysqld_bootstrap
 MariaDB - galera_new_cluster
 
 ## Resources
-Codership Library
-galeracluster.com/library
+[Codership Library](galeracluster.com/library)
