@@ -29,13 +29,19 @@ We will use rsync as a physical state transfer
 * Enable Error Logging
 
 When you install MariaDB in Ubuntu 22.04, It will create a Galera config template in the directory.
+
 Bind to 0.0.0.0 to play it safe. 
+
 ss command to see listening ports.
+
 `wsrep_node_name` and `wsrep_node_address` will be unique to the servers for the configuration files. the `wsrep_cluster_name` needs to be the same across the board. 
+
 Point to Galera Library!!! `wsrep_provider` 
 
 ### Galera Ports
+
 MySQL - TCP 3306
+
 Galera Cluster - TCP & UDP 4567
 
 ## Caveats of Starting a Cluster
