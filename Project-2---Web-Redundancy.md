@@ -1,4 +1,4 @@
-## To-Do
+## To Do
 * Configure OPT VRRP Network on VyOS01 & VyOS02
 * Configure Web02 to have a basic Apache web server.
 * Set up HaProxy01 to point to Web01 and Web02
