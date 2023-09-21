@@ -8,6 +8,8 @@ Configure Redundancy (Galera)
 
 on u1, run "mariadb_secure_install" to secure your database and set a root password. It should sync across u2 and u3. Test by accessing mysql (`mysql -u root -p`) with your new password on each server.
 
+### Helpful Tips
+
 MariaDB Galera Template:
  `/etc/mysql/mariadb.conf.d`
 
