@@ -31,3 +31,9 @@ To install MariaDB, we can run `sudo apt install mariadb-server`
 Next, we can configure the /etc/mysql/mariadb.conf.d to change the galera config template. 
 
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/46f5343a-50b2-4c8f-b02d-da72576195ae)
+
+Make sure to do the configurations for the other two boxes.
+
+Once you're done, your cluster size in MariaDB should show a value of 3.
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/1a1a5b0d-4028-49f1-a7ed-565c687158dc)
+
