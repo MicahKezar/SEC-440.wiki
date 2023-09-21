@@ -23,3 +23,11 @@ MariaDB Should Bind TCP 3306 to 0.0.0.0 instead of LocalHost.
 `nc -zv x.x.x.x xx` ti determine whether or not a host can connect to another host.
 
 `/var/logs` for troubleshooting
+
+## Install and Configure MariaDB for U1, U2, U3
+
+To install MariaDB, we can run `sudo apt install mariadb-server`
+
+Next, we can configure the /etc/mysql/mariadb.conf.d to change the galera config template. 
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/4885dd56-be4d-4e97-8c30-910f7d646afc)
