@@ -30,4 +30,4 @@ To install MariaDB, we can run `sudo apt install mariadb-server`
 
 Next, we can configure the /etc/mysql/mariadb.conf.d to change the galera config template. 
 
-![image](https://github.com/MicahKezar/SEC-440/assets/71364527/4885dd56-be4d-4e97-8c30-910f7d646afc)
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/46f5343a-50b2-4c8f-b02d-da72576195ae)
