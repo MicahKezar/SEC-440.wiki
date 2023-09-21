@@ -37,3 +37,7 @@ Make sure to do the configurations for the other two boxes.
 Once you're done, your cluster size in MariaDB should show a value of 3.
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/1a1a5b0d-4028-49f1-a7ed-565c687158dc)
 
+## Add Datacenter to HaProxy
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/f18d9fe7-1f17-4138-b5ec-d59c9bc9fdfb)
+
+
