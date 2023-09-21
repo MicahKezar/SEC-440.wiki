@@ -4,3 +4,4 @@ Welcome to the SEC-440 wiki!
 * [[ Project 1 ]]
 * [[ Project 2 - Web Redundancy ]]
 * [[ Week 4 Notes: Databases and Galera ]]
+* [[ Project 3 - Application ]]
