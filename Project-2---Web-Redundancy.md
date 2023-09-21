@@ -47,3 +47,4 @@ The first thing we need to do is change our NAT rule that points to the webserve
 Next, I created a source rule for the 6.0 network to allow the traffic to be masquerated.
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/6869e268-5378-4b52-8a40-0cec0b24f6ca)
 
+These were all of the changes that needed to be made. Everything works perfectly!
