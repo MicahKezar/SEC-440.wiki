@@ -46,3 +46,12 @@ Galera Cluster - TCP & UDP 4567
 
 ## Caveats of Starting a Cluster
 A cluster is multiple nodes. Look for Primary Component. Tell First Node it's the Primary Component.
+
+## Starting Nodes
+Bootstrap Database & Galera on Seed Node
+MySQL - mysqld_bootstrap
+MariaDB - galera_new_cluster
+
+## Resources
+Codership Library
+galeracluster.com/library
