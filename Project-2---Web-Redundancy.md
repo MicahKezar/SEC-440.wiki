@@ -36,3 +36,14 @@ We need to create a file in the /etc/keepalived/ directory called keepalived.con
 
 ### HAProxy02
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/a561efc4-a858-4dfd-8cab-2aad8522088d)
+
+## Firewall Configurations
+We need to allow the 10.0.6.0 network to pass through the firewall properly. To do so, we have to make a few changes. 
+
+The first thing we need to do is change our NAT rule that points to the webserver. We need to point it to the load balancer instead.
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/f06e8666-b6d5-4366-ba05-e9d289b913c7)
+
+
+Next, I created a source rule for the 6.0 network to allow the traffic to be masquerated.
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/6869e268-5378-4b52-8a40-0cec0b24f6ca)
+
