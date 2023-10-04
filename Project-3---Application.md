@@ -2,13 +2,13 @@
 
 ✓ Set up u1, u2, u3 with network and basic configuration
 
-Configure them as database servers (MariaDB)
+✓ Configure them as database servers (MariaDB)
 
-Configure Redundancy (Galera)
+✓ Configure Redundancy (Galera)
 
-on u1, run "mariadb_secure_install" to secure your database and set a root password. It should sync across u2 and u3. Test by accessing mysql (`mysql -u root -p`) with your new password on each server.
+✓ on u1, run "mariadb_secure_install" to secure your database and set a root password. It should sync across u2 and u3. Test by accessing mysql (`mysql -u root -p`) with your new password on each server.
 
-Configure a web application on Web01 and Web02 that utilizes the synchronized u1, u2, and u3 databases.
+✓ Configure a web application on Web01 and Web02 that utilizes the synchronized u1, u2, and u3 databases.
 
 ### Helpful Tips
 
