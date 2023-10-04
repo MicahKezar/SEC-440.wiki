@@ -40,4 +40,24 @@ Once you're done, your cluster size in MariaDB should show a value of 3.
 ## Add Datacenter to HaProxy
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/f18d9fe7-1f17-4138-b5ec-d59c9bc9fdfb)
 
+# Part 2: Tiered Web Application
+Configure a web application on Web01 and Web02 that utilizes the synchronized databases on u1, u2, u3.  
 
+## PHP & HTML
+I configured a basic PHP web application that utilizes MySQL to Query the user-selected Pokemon, which then displays the selected Pokemon card. 
+
+To do this, I began with my index.html on both webservers. 
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/c1efcb9f-f39a-45cb-81c7-335afb611928)
+
+Next, I utilized the "name" variable from the index.html to point to our pokemon.php page, which will handle the post request.
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/cd5230db-f6de-48e6-8e3a-5416e8a7bd3b)
+
+## MySQL Database
+The MySQL Database contains a table called Pokemon. This Table has 3 columns: ID, IMAGE, and name. There are 3 rows for the defined Pokemon. The image column initially was supposed to contain an image file, however I would encounter encoding issues on the website. Instead, I hosted the images locally on both Web01 and Web02 (Poor practice, I know), and then used MySQL as a "Pointer" to tell the webserver where to grab the images from locally. 
+
+This was the simplest way for me to go about image handling with MySQL without digging myself into a deeper hole. 
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/a1b03493-9697-41a0-a4f8-cd2159db2d10)
+
+ 
