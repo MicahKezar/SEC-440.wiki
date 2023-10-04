@@ -58,6 +58,16 @@ Next, I utilized the "name" variable from the index.html to point to our pokemon
 The MySQL Database contains a table called Pokemon. This Table has 3 columns: ID, IMAGE, and name. There are 3 rows for the defined Pokemon. The image column initially was supposed to contain an image file, however I would encounter encoding issues on the website. Instead, I hosted the images locally on both Web01 and Web02 (Poor practice, I know), and then used MySQL as a "Pointer" to tell the webserver where to grab the images from locally. 
 
 This was the simplest way for me to go about image handling with MySQL without digging myself into a deeper hole. 
+
 ![image](https://github.com/MicahKezar/SEC-440/assets/71364527/a1b03493-9697-41a0-a4f8-cd2159db2d10)
+
+## Results
+
+The Finished Result is a fully functioning PHP Webserver that utilizes My SQL database. 
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/90ea072e-7943-45e2-bb74-bee3131e24d9)
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/38a469f2-f2c2-4f6a-89a1-22793aac776b)
+
 
  
