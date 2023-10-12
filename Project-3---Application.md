@@ -6,7 +6,7 @@
 
 ✓ Configure Redundancy (Galera)
 
-✓ on u1, run "mariadb_secure_install" to secure your database and set a root password. It should sync across u2 and u3. Test by accessing mysql (`mysql -u root -p`) with your new password on each server.
+✓ on u1, run "mariadb-secure-installation" to secure your database and set a root password. It should sync across u2 and u3. Test by accessing mysql (`mysql -u root -p`) with your new password on each server.
 
 ✓ Configure a web application on Web01 and Web02 that utilizes the synchronized u1, u2, and u3 databases.
 
