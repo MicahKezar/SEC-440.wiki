@@ -8,7 +8,7 @@
 * You are welcome to use vcenter resources or your own. AWS is another option and I can provide access to an AWS sandbox for teams who are interested.
 
 
-## Attacker
+# Attacker
 As the attacker, we wanted to create a basic Python script that will use an encryption key to encrypt an entire file directory. As we are using this on our own devices, we wanted to put some safeguards in place. These safeguards included:
 
 * Targetting a SPECIFIC file directory on the Desktop, not the entire computer file directory.
@@ -166,7 +166,7 @@ show_popup(message_text)
 sys.exit()
 ```
 
-## Defender
+# Defender
 
 ```
 import os
