@@ -166,7 +166,15 @@ show_popup(message_text)
 sys.exit()
 ```
 
-# Defender
+## Mitigation: Watchdog 
+
+[Link to watchdog download / documentation](https://pypi.org/project/watchdog/)
+
+### Methodology
+
+The methodology behind our mitigation was relatively simple. The idea was that because our ransomware would encrypt, create the new encrypted file, **THEN** delete the 
+
+### Code:
 
 ```
 import os
@@ -216,4 +224,5 @@ except KeyboardInterrupt:
     observer.stop()
 
 observer.join()
+
 ```
