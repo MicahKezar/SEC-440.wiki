@@ -17,6 +17,30 @@ As the attacker, we wanted to create a basic Python script that will use an encr
 
 We then wanted to make a "Decrypter" to decrypt the files we encrypted. This was simple to do as we reused the same key we used to encrypt the files in the first place.
 
+## Example
+For our example, we have our File Directory on the Desktop called "Encrypt Me." Inside, is a .txt file and a .pdf file. 
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/5fa45d92-3e8e-4f08-a91f-23ac43353c79)
+
+When we run our Encryption Script, we get hit with the following message:
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/f2bf56e5-1007-48c1-aa72-a2e069eea9d3)
+
+As you can see, the files are now .encrypted. And when we try to open them to see the contents...
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/9de50c36-7d50-47bc-83ad-7c51b1bbfd0b)
+
+The file is fully encrypted! 
+
+When we run our decrypter, we get prompted with this nice little message:
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/7607718f-374b-461a-8576-b2db46aa22ef)
+
+And our files are back! We can even go into them and see the contents of them again!
+
+![image](https://github.com/MicahKezar/SEC-440/assets/71364527/7ae39f34-d3d2-4652-9e20-b553a6e64bfd)
+
+
 ## Encryption Code
 ```
 import os
