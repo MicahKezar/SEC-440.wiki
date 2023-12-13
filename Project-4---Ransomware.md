@@ -1,5 +1,13 @@
 💀👼In this team activity we are going to wear two hats.  The attacker will create proof of concept ransomware and the defender will seek to mitigate the threat.  This is the dichotomy of cyber security that we must deal with.
 
+## Constraints
+* Not a bash script or regurgitation of the commands shown in the video
+* You could use Powershell, Python, C, C++, Go, ruby or any other compiled or interpreted languages.
+* Do not use existing malware, you are authoring this code
+* Target Windows or Linux (for those of you who want a stretch goal, you could make it work on linux and windows)
+* You are welcome to use vcenter resources or your own. AWS is another option and I can provide access to an AWS sandbox for teams who are interested.
+
+
 ## Attacker
 As the attacker, we wanted to create a basic Python script that will use an encryption key to encrypt an entire file directory. As we are using this on our own devices, we wanted to put some safeguards in place. These safeguards included:
 
