@@ -166,13 +166,21 @@ show_popup(message_text)
 sys.exit()
 ```
 
-## Mitigation: Watchdog 
+# Mitigation: Watchdog 
 
 [Link to watchdog download / documentation](https://pypi.org/project/watchdog/)
 
 ### Methodology
 
-The methodology behind our mitigation was relatively simple. The idea was that because our ransomware would encrypt, create the new encrypted file, **THEN** delete the 
+The methodology behind our mitigation was relatively simple. The idea was that because our ransomware would encrypt, create the new encrypted file, and **THEN** delete the original file; we could interrupt this process.
+
+Our first step was to find a way of monitoring directory integrity, which came in the form of Watchdog (which we found on google very quickly). Now with a way of detecting file creation / editing events within our target directory, we were able to then take action automatically. We decided that creating a backup of the newly affected file would be the easiest way to maintain data integrity (as opposed to blocking the process); from here we decided to store the backup file in a desktop folder so that the file wasn't backed up to its initial folder (More on that later). After a couple test runs and general debugging, this proved an excellent solution to mitigating our ransomware.
+
+### Debugging
+
+* Initially, we tried to create the .backup file within the same directory. This however would cause the file to keep getting encrypted which would not be helpful.
+
+* We also told the program to make backups of any files without the .encrypted tag, which would cause the program to continually duplicate backups. Which was especially funny when the ransomware would create an encrypted file before watchdog could react, which would then cause an infinite loop of duplicating fully encrypted backups (adding a .backup for each iteration)
 
 ### Code:
 
